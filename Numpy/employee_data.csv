@@ -1,0 +1,101 @@
+ID,Full_Name,Department,Salary,Join_Date,Status
+1,James Wilson,Marketing,72400,2023-05-14,Active
+2,Maria Garcia,IT Support,,2022-11-20,Active
+3,Robert Chen,Engineering,98000,2021-03-05,
+4,Sarah Miller,,55900,2024-01-12,Active
+5,David Smith,Sales,81200,,Active
+6,Emily Brown,Engineering,102500,2020-06-15,Active
+7,Michael Taylor,Finance,,2021-12-01,Active
+8,Linda White,Marketing,68000,2023-09-22,Active
+9,William Davis,Legal,115000,2019-04-10,Active
+10,,Sales,75400,2022-02-18,On Leave
+11,Richard Martin,Operations,62000,2023-11-05,Active
+12,Susan Thompson,Engineering,110000,2021-07-30,Active
+13,Joseph Clark,Finance,92000,2020-01-25,Active
+14,Jessica Lewis,HR,,2023-04-14,Active
+15,Thomas Walker,IT Support,66500,2022-05-19,Active
+16,Karen Hall,,71000,2021-10-10,Active
+17,Christopher Allen,Sales,79000,,Active
+18,Nancy Young,Engineering,105000,2018-11-12,Active
+19,Matthew King,Finance,95000,2022-06-04,On Leave
+20,Lisa Wright,Operations,,2023-08-15,Active
+21,Daniel Scott,IT Support,63000,2022-03-12,Active
+22,Sandra Green,Sales,77000,2021-09-20,Active
+23,Paul Adams,Engineering,108000,2020-12-05,Active
+24,Donna Baker,HR,54000,2024-02-01,
+25,Kevin Gonzalez,Finance,87000,2021-05-14,Active
+26,Ashley Nelson,Marketing,,2023-07-07,Active
+27,Brian Carter,Legal,118000,2019-08-19,Active
+28,Carol Mitchell,Operations,61000,2022-10-10,Active
+29,George Perez,Engineering,99000,2021-01-22,Active
+30,Michelle Roberts,Sales,74000,2023-12-15,Active
+31,Kenneth Turner,Finance,,2020-04-30,Active
+32,Dorothy Phillips,HR,57000,2023-06-18,On Leave
+33,Steven Campbell,IT Support,65000,2022-09-05,Active
+34,Kimberly Parker,Marketing,70000,2021-11-25,Active
+35,Edward Evans,Engineering,104000,,Active
+36,Margaret Edwards,Sales,78000,2022-07-12,Active
+37,Ronald Collins,Finance,94000,2021-02-28,Active
+38,Betty Stewart,Operations,63000,2023-05-05,Active
+39,Anthony Sanchez,Legal,120000,2018-12-01,Active
+40,Helen Morris,HR,,2024-03-10,Active
+41,Jason Rogers,Engineering,107000,2020-08-20,Active
+42,Nicole Reed,,72000,2022-11-14,Active
+43,Jeff Cook,Sales,76000,2021-04-05,Active
+44,Amy Morgan,Finance,93000,2023-01-22,Active
+45,Patrick Bell,IT Support,67000,,Active
+46,Deborah Murphy,Operations,65000,2020-10-15,Active
+47,Frank Bailey,Engineering,112000,2019-07-07,On Leave
+48,Janet Rivera,HR,59000,2023-09-12,Active
+49,Raymond Cooper,Sales,79000,2021-12-25,Active
+50,Catherine Richardson,Finance,,2022-04-18,Active
+51,Gregory Cox,Marketing,73000,2023-02-05,Active
+52,Sharon Howard,Legal,122000,2018-05-20,Active
+53,Samuel Ward,Engineering,101000,2021-11-10,Active
+54,Alice Peterson,Operations,62000,2022-08-22,Active
+55,,Sales,75000,2023-04-30,Active
+56,Virginia James,Finance,90000,2020-09-15,Active
+57,Stephen Watson,HR,55000,2024-04-12,Active
+58,Kathleen Brooks,IT Support,,2022-01-05,Active
+59,Larry Kelly,Engineering,109000,2021-06-18,Active
+60,Brenda Sanders,Marketing,74000,2023-10-25,Active
+61,Scott Price,Sales,77000,2022-03-14,Active
+62,Gloria Bennett,Finance,92000,2021-08-30,Active
+63,Douglas Wood,Operations,66000,,Active
+64,Pamela Barnes,Legal,125000,2017-11-05,Active
+65,Peter Ross,Engineering,115000,2019-02-18,On Leave
+66,Heather Henderson,HR,58000,2023-07-22,Active
+67,Jose Coleman,Sales,81000,2022-11-01,Active
+68,Ann Jenkins,Finance,97000,2021-04-12,Active
+69,Walter Perry,Marketing,,2023-05-30,Active
+70,Evelyn Powell,IT Support,68000,2022-08-05,Active
+71,Harold Long,Engineering,103000,2020-03-15,Active
+72,Jean Patterson,Operations,64000,2021-10-20,Active
+73,Albert Hughes,Sales,76000,2023-01-05,Active
+74,Victoria Flores,Finance,94000,2022-06-14,Active
+75,Carl Washington,Legal,,2016-09-22,Active
+76,Martha Butler,HR,N/A,2024-05-01,Active
+77,Lawrence Simmons,Engineering,106000,2021-02-10,Active
+78,Frances Foster,Marketing,71000,2023-08-18,Active
+79,Wayne Gonzales,Sales,79000,2022-12-25,Active
+80,Ann Bryant,Finance,93000,2020-07-05,Active
+81,Roger Alexander,IT Support,65000,,On Leave
+82,Teresa Russell,Operations,62000,2022-04-30,Active
+83,Jack Griffin,Engineering,111000,2019-05-18,Active
+84,Sara Diaz,HR,56000,2023-11-14,Active
+85,Jesse Hayes,Sales,,2021-09-05,Active
+86,Rose Myers,Finance,98000,2022-01-22,Active
+87,Billy Ford,Marketing,72000,2023-06-30,Active
+88,Julia Hamilton,Legal,130000,2015-12-12,Active
+89,Bruce Graham,Engineering,108000,2020-05-05,Active
+90,Theresa Sullivan,,63000,2021-12-18,Active
+91,Eugene Wallace,Sales,78000,2023-09-01,Active
+92,Beverly Woods,Finance,95000,2022-10-10,Active
+93,Wayne Cole,IT Support,67000,2021-03-25,Active
+94,Grace West,HR,55000,2024-06-15,Active
+95,Louis Jordan,Engineering,114000,,Active
+96,Denise Owens,Marketing,70000,2023-04-10,Active
+97,Billy Reynolds,Sales,75000,2022-07-05,Active
+98,Marilyn Fisher,Finance,,2021-01-14,On Leave
+99,Philip Ellis,Operations,65000,2020-09-22,Active
+100,Kathryn Harrison,Legal,132000,2014-10-30,Active
